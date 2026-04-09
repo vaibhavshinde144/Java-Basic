@@ -73,8 +73,4 @@ public class BankAccount {
 				+ customerAddress + ", accountNumber=" + accountNumber + ", currency=" + currency + ", accountBalance="
 				+ accountBalance + "]";
 	}
-	
-	
-	
-
 }
