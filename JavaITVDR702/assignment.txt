@@ -1,0 +1,1 @@
+What is the difference between FileReader and FileWriter in Java? Give one example use case for each.
