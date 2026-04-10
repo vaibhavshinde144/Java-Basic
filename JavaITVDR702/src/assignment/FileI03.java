@@ -7,6 +7,7 @@ import java.io.FileWriter;
 
 public class FileI03 {
 public static void main(String[] args)throws IOException {
+	
 	File file = new File("assignment.txt");
 	if(file.createNewFile()) {
 		System.out.println("File created-"+file.getName());
